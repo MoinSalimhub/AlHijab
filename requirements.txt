@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-CORS
+Flask-Login
+Flask-Migrate
+python-dotenv
+stripe
+werkzeug
+email-validator
